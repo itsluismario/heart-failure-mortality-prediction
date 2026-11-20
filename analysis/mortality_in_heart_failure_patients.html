@@ -2326,7 +2326,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 <h1>Methods</h1>
 <section id="python-libraries-import" class="level2">
 <h2 class="anchored" data-anchor-id="python-libraries-import">Python Libraries Import</h2>
-<div id="bfd462d4" class="cell" data-execution_count="1">
+<div id="4f4e0f2e" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -2336,7 +2336,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </section>
 <section id="data-import-and-preparation" class="level2">
 <h2 class="anchored" data-anchor-id="data-import-and-preparation">Data Import and Preparation</h2>
-<div id="16b17a49" class="cell" data-execution_count="2">
+<div id="d87d6429" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Define the dataset URL</span></span>
@@ -2472,7 +2472,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </section>
 <section id="data-inspection" class="level2">
 <h2 class="anchored" data-anchor-id="data-inspection">Data Inspection</h2>
-<div id="36e17810" class="cell" data-execution_count="3">
+<div id="24aa3e12" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>row_ncol<span class="op">=</span>df.shape</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>col_names<span class="op">=</span>df.columns</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>df_n_na<span class="op">=</span>df.isna().<span class="bu">sum</span>()</span>
@@ -2529,7 +2529,7 @@ memory usage: 30.5 KB</code></pre>
 </section>
 <section id="inspect-target-variable" class="level2">
 <h2 class="anchored" data-anchor-id="inspect-target-variable">Inspect target Variable</h2>
-<div id="c57e4f43" class="cell" data-execution_count="4">
+<div id="d6ffd635" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>motaility_percentages<span class="op">=</span>df[<span class="st">&quot;DEATH_EVENT&quot;</span>].value_counts(normalize<span class="op">=</span><span class="va">True</span>)<span class="op">*</span><span class="dv">100</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(motaility_percentages,<span class="dv">1</span>))</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -2559,7 +2559,7 @@ Name: proportion, dtype: float64</code></pre>
 </section>
 <section id="data-splitting" class="level2">
 <h2 class="anchored" data-anchor-id="data-splitting">Data Splitting</h2>
-<div id="723faf29" class="cell" data-execution_count="5">
+<div id="e34982b2" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.model_selection <span class="im">import</span> train_test_split</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>X <span class="op">=</span> df.drop(columns<span class="op">=</span>[<span class="st">&quot;DEATH_EVENT&quot;</span>, <span class="st">&quot;time&quot;</span>])</span>
@@ -2589,7 +2589,7 @@ Testing set: (60, 11)</code></pre>
 </section>
 <section id="heart-failure-patients-distribution-by-age" class="level2">
 <h2 class="anchored" data-anchor-id="heart-failure-patients-distribution-by-age">Heart Failure Patients Distribution by Age</h2>
-<div id="c4fe11b5" class="cell" data-execution_count="6">
+<div id="e4d3c12c" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">4</span>))</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>sns.histplot(data<span class="op">=</span>train_df, x<span class="op">=</span><span class="st">&quot;age&quot;</span>, bins<span class="op">=</span><span class="dv">15</span>,color<span class="op">=</span>plot_color)</span>
@@ -2611,7 +2611,7 @@ Testing set: (60, 11)</code></pre>
 </section>
 <section id="heart-failure-patients-distribution-by-sex" class="level2">
 <h2 class="anchored" data-anchor-id="heart-failure-patients-distribution-by-sex">Heart Failure Patients distribution by sex</h2>
-<div id="458c77dc" class="cell" data-execution_count="7">
+<div id="d2fbb3c5" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">4</span>))</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>sns.countplot(data<span class="op">=</span>train_df, x<span class="op">=</span><span class="st">&quot;sex&quot;</span>,color<span class="op">=</span>plot_color)</span>
@@ -2634,7 +2634,7 @@ Testing set: (60, 11)</code></pre>
 </section>
 <section id="mortality-by-age" class="level2">
 <h2 class="anchored" data-anchor-id="mortality-by-age">Mortality by Age</h2>
-<div id="b9723964" class="cell" data-execution_count="8">
+<div id="47830d1d" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">4</span>))</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>sns.boxplot(data<span class="op">=</span>train_df, x<span class="op">=</span><span class="st">&quot;DEATH_EVENT&quot;</span>, y<span class="op">=</span><span class="st">&quot;age&quot;</span>,color<span class="op">=</span>plot_color)</span>
@@ -2657,7 +2657,7 @@ Testing set: (60, 11)</code></pre>
 </section>
 <section id="mortatlity-by-sex" class="level2">
 <h2 class="anchored" data-anchor-id="mortatlity-by-sex">Mortatlity by sex</h2>
-<div id="fb7c174e" class="cell" data-execution_count="9">
+<div id="8bfd4ec6" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>mortality_by_sex <span class="op">=</span> (</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    train_df.groupby(<span class="st">&quot;sex&quot;</span>)[<span class="st">&quot;DEATH_EVENT&quot;</span>]</span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    .mean()</span>
@@ -2690,7 +2690,7 @@ Testing set: (60, 11)</code></pre>
 <section id="baseline-model" class="level3">
 <h3 class="anchored" data-anchor-id="baseline-model">Baseline Model</h3>
 <p>We first use a Dummy Classifier as a baseline to evaluate whether our classification model performs better than simply predicting the majority class.</p>
-<div id="22fd1f76" class="cell" data-execution_count="10">
+<div id="3bdd600c" class="cell" data-execution_count="10">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.dummy <span class="im">import</span> DummyClassifier</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>dummy_model <span class="op">=</span> DummyClassifier(strategy<span class="op">=</span><span class="st">&quot;most_frequent&quot;</span>)</span>
@@ -2703,7 +2703,7 @@ Testing set: (60, 11)</code></pre>
 <section id="logistic-regression" class="level3">
 <h3 class="anchored" data-anchor-id="logistic-regression">Logistic Regression</h3>
 <p>We use logistic regression to predict mortality outcomes based on clinical measurements. StandardScaler is applied to standardize the features before model training.</p>
-<div id="c6d3c951" class="cell" data-execution_count="11">
+<div id="06226d3c" class="cell" data-execution_count="11">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.linear_model <span class="im">import</span> LogisticRegression</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.preprocessing <span class="im">import</span> StandardScaler</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.pipeline <span class="im">import</span> make_pipeline</span>
@@ -2722,7 +2722,7 @@ Testing set: (60, 11)</code></pre>
 <section id="model-evaluation" class="level2">
 <h2 class="anchored" data-anchor-id="model-evaluation">Model Evaluation</h2>
 <p>We evaluate the Dummy Classifier and Logistic Regression using stratified 5-fold cross-validation on the training data. We compare accuracy, recall, and F1-score to assess their predictive performance.</p>
-<div id="4fd27c9c" class="cell" data-execution_count="12">
+<div id="91624a57" class="cell" data-execution_count="12">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.model_selection <span class="im">import</span> StratifiedKFold, cross_validate</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -2767,7 +2767,7 @@ Logistic Regression     0.749   0.444      0.53</code></pre>
 <section id="final-test-evaluation" class="level3">
 <h3 class="anchored" data-anchor-id="final-test-evaluation">Final Test Evaluation</h3>
 <p>After comparing the models using cross-validation, we evaluate Logistic Regression on the held-out test set.</p>
-<div id="15c0bd17" class="cell" data-execution_count="13">
+<div id="cc578e10" class="cell" data-execution_count="13">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.metrics <span class="im">import</span> accuracy_score, recall_score, f1_score, confusion_matrix</span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>test_pred <span class="op">=</span> logistic_model.predict(X_test)</span>
